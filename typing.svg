@@ -54,7 +54,7 @@
         x='50%' text-anchor='middle'
         letter-spacing='normal'>
         <textPath xlink:href='#path2'>
-            I am a DevOps engineer
+            I'm a DevOps engineer
         </textPath>
     </text>
 </svg>
