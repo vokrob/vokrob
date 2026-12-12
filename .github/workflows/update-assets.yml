@@ -105,7 +105,7 @@ jobs:
       - name: Fetch Typing SVG
         run: |
           curl -sfSL --retry 5 --retry-delay 10 --max-time 60 -o typing.svg \
-            "https://readme-typing-svg.herokuapp.com/?font=Fira+Code&color=00FF00&background=FFFFFF00&lines=Welcome+to+my+profile;My+name+is+Danil+Borkov;I+am+a+DevOps+engineer&center=true"
+            "https://readme-typing-svg.herokuapp.com/?font=Fira+Code&color=00FF00&background=FFFFFF00&lines=Welcome+to+my+profile;My+name+is+Danil+Borkov;I%27m+a+DevOps+engineer&center=true"
           test -s typing.svg
           xmllint --noout typing.svg
 
